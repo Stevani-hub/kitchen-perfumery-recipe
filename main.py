@@ -16,3 +16,4 @@ os.makedirs(out, exist_ok=True)
 with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
     f.write(TEXT)
 print(TEXT)
+print(len(TEXT))
