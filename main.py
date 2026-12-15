@@ -9,7 +9,7 @@ Total: 30.0 g.
 Steps: 1) Add base notes to the alcohol, swirl 30 seconds. 2) Add heart notes, swirl again. 3) Add top notes last so the fruit stays bright. 4) Cap, shake gently, rest in a dark cupboard 14 days, shaking daily. 5) Chill overnight, filter if cloudy, bottle and label with the date.
 Wear: one spray per wrist; bright fruit first, powdery iris and white flowers next, warm praline and tonka last.
 Safety: patch-test on the inner elbow for 24 hours first; stop if it itches or reddens, keep away from eyes and flames, and never ingest."""
-assert len(TEXT) <= 1000, len(TEXT)
+assert len(TEXT) <= 1000 and "30.0 g" in TEXT, len(TEXT)
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
